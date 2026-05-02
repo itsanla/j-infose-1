@@ -1,0 +1,201 @@
+text,actual_tag,predicted_tag,confidence,correct
+Pembayaran saya gagal terus,complaint,complaint,0.4351,yes
+Pesanan saya salah lagi nih,complaint,churning,0.7639,no
+Pengirimannya telat banget,complaint,feedback_positive,0.5282,no
+Aplikasi nya error mulu,complaint,complaint,0.5568,yes
+Layanan disini kurang memuaskan,complaint,feedback_positive,0.3378,no
+Antrian disini panjang sekali,complaint,complaint,0.4343,yes
+Makanan saya datang sudah dingin,complaint,feedback_positive,0.3197,no
+Saya pesan nasi goreng tapi dapat nasi putih,complaint,complaint,0.3701,yes
+Saya sudah bayar tapi pesanan belum diproses,complaint,inquiry,0.4684,no
+Makanan yang datang basi dan tidak segar,complaint,feedback_positive,0.4211,no
+Pembayaran saya gagal tapi udah dipotong,complaint,complaint,0.5245,yes
+"Pesanan saya salah, mau komplain",complaint,churning,0.7885,no
+"Pengiriman saya telat, sudah 2 jam",complaint,inquiry,0.6157,no
+Fitur promo tidak bisa dipakai,complaint,complaint,0.3014,yes
+"Aplikasi error terus, tidak bisa buka",complaint,complaint,0.4496,yes
+Layanan di tempat sangat tidak memuaskan,complaint,feedback_positive,0.5278,no
+Antrian di restoran sangat panjang sekali,complaint,feedback_positive,0.6093,no
+Makanan yang datang basi dan tidak enak,complaint,feedback_positive,0.5242,no
+Pembayaran saya gagal tapi udah potong saldo,complaint,complaint,0.5328,yes
+"Pesanan saya salah lagi deh, kecewa banget",complaint,churning,0.8295,no
+Pesanan saya masih belum nyampe juga,complaint,inquiry,0.5176,no
+Aplikasi kamu bermasalah terus,complaint,complaint,0.3858,yes
+"Saya pesen makanan dingin, gimana ini",complaint,complaint,0.4775,yes
+Layanan kamu kurang memuaskan banget,complaint,feedback_positive,0.6212,no
+Saya tunggu pesanan 2 jam lebih,complaint,churning,0.7012,no
+"Makanan saya basi, tidak enak",complaint,churning,0.5020,no
+Saya coba bayar berulang kali gagal,complaint,complaint,0.3409,yes
+Antrian di restoran kamu panjang banget,complaint,feedback_positive,0.3926,no
+Pembayaran saya gagal tapi uang sudah terpotong,complaint,complaint,0.4761,yes
+"Pesanan saya salah lagi deh, kayaknya kurang perhatian",complaint,churning,0.7998,no
+"Pengiriman telat banget, sudah 2 jam belum sampai",complaint,feedback_positive,0.3277,no
+"Aplikasi kamu error terus, gak bisa pesan",complaint,complaint,0.6015,yes
+"Layanan disini kurang memuaskan, harusnya lebih baik",complaint,feedback_positive,0.4000,no
+"Antrian disini panjang banget, gak nyaman",complaint,complaint,0.3678,yes
+Makanan yang saya terima sudah dingin,complaint,feedback_positive,0.4559,no
+"Pesan saya tidak sesuai, ada yang salah",complaint,churning,0.7015,no
+Saya sudah bayar tapi statusnya masih pending,complaint,complaint,0.5061,yes
+Makanan yang dikirim salah sama pesanan saya,complaint,churning,0.5967,no
+Pesanannya udah lewat 1 jam masih belum nyampe,complaint,complaint,0.4419,yes
+Gak nyangka pembayaran saya gagal terus padahal udah transfer,complaint,complaint,0.7007,yes
+Jam buka restoran kamu mulai jam berapa,inquiry,potential_buyer,0.9463,no
+Harga menu nasi goreng berapa,inquiry,potential_buyer,0.9766,no
+Apakah ada promo hari ini,inquiry,potential_buyer,0.5432,no
+Menu apa saja yang sedang ada,inquiry,potential_buyer,0.7260,no
+Cara bayar online tidak bisa,inquiry,potential_buyer,0.3660,no
+Jam tutup restoran kamu jam berapa,inquiry,potential_buyer,0.9468,no
+Apakah ada diskon untuk pembelian online,inquiry,potential_buyer,0.8921,no
+Menu spesial hari ini apa,inquiry,potential_buyer,0.6442,no
+Status pesanan saya sudah sampai mana,inquiry,inquiry,0.4906,yes
+Cara daftar akun di aplikasi restoran kamu bagaimana,inquiry,potential_buyer,0.4577,no
+Jam berapa restoran buka hari ini,inquiry,potential_buyer,0.7268,no
+Apakah ada menu promo hari ini,inquiry,potential_buyer,0.7076,no
+Berapa harga menu spaghetti,inquiry,potential_buyer,0.9794,no
+Bisa bayar pake ovo ga,inquiry,potential_buyer,0.3930,no
+Pesanan saya sudah dikirim belum,inquiry,inquiry,0.7184,yes
+Cara daftar jadi member gimana,inquiry,inquiry,0.3105,yes
+Ada promo diskon ga hari ini,inquiry,potential_buyer,0.4252,no
+Cara pakai voucher di aplikasi,inquiry,complaint,0.2757,no
+Kebijakan pengembalian barang rusak gimana,inquiry,inquiry,0.3357,yes
+Status pesanan saya masih diproses apa sudah dikirim,inquiry,inquiry,0.6935,yes
+Jam operasional kalian sampai jam berapa nih,inquiry,potential_buyer,0.8137,no
+Menu kalian ada sate kambing gak,inquiry,potential_buyer,0.4270,no
+Harga pizza besar berapa,inquiry,potential_buyer,0.9231,no
+Kalian terima pembayaran via gopay gak,inquiry,complaint,0.3689,no
+Cara daftar jadi membernya gimana,inquiry,inquiry,0.3105,yes
+Ada promo apa nih buat hari ini,inquiry,potential_buyer,0.5753,no
+Cara pake voucher diskonnya gimana,inquiry,inquiry,0.3014,yes
+Saya lupa password akun saya gimana cara reset,inquiry,inquiry,0.4564,yes
+Jam buka restoran kalian sampai berapa nih,inquiry,potential_buyer,0.9009,no
+Menu makanan apa aja yang tersedia hari ini,inquiry,potential_buyer,0.5667,no
+Berapa harga paket nasi goreng kalian,inquiry,potential_buyer,0.8832,no
+Apakah bisa bayar pakai OVO,inquiry,inquiry,0.6913,yes
+Cara daftar akun di aplikasi kalian gimana,inquiry,potential_buyer,0.4323,no
+Ada promo apa nih untuk hari ini,inquiry,potential_buyer,0.7594,no
+Cara menggunakan voucher diskonnya gimana,inquiry,inquiry,0.3801,yes
+Kalo salah pesan bisa dikembalikan gak,inquiry,churning,0.4739,no
+Apakah ada biaya pengiriman atau Engga,inquiry,potential_buyer,0.5203,no
+Jam buka restoran kalian sampai berapa ya,inquiry,potential_buyer,0.7615,no
+Harga menu spesial hari ini berapa,inquiry,potential_buyer,0.9124,no
+Apakah ada promo untuk pembelian online hari ini,inquiry,potential_buyer,0.7005,no
+"Halo, berapa harga paket makanan untuk 5 orang?",potential_buyer,potential_buyer,0.7702,yes
+Apakah ada diskon untuk pembelian di atas 50 ribu?,potential_buyer,potential_buyer,0.8095,yes
+Rekomendasi menu apa yang paling enak di sini?,potential_buyer,potential_buyer,0.7641,yes
+Harga menu spesial berapa ya?,potential_buyer,potential_buyer,0.9303,yes
+Apakah ada yang lebih murah dari menu ini?,potential_buyer,potential_buyer,0.5132,yes
+Paket hemat apa saja yang ada di sini?,potential_buyer,potential_buyer,0.6327,yes
+Kalian ada diskon hari ini tidak?,potential_buyer,potential_buyer,0.4103,yes
+Apakah kalian melayani delivery ke daerah saya?,potential_buyer,potential_buyer,0.6447,yes
+Minimal order berapa untuk delivery?,potential_buyer,potential_buyer,0.8763,yes
+Metode pembayaran apa saja yang diterima?,potential_buyer,inquiry,0.8781,no
+Harga paket combo berapa nih,potential_buyer,potential_buyer,0.7871,yes
+Paket hematnya apa aja isinya,potential_buyer,potential_buyer,0.4585,yes
+Ada diskon gak buat pembelian pertama,potential_buyer,churning,0.4956,no
+Rekomendasi menu apa yang paling enak,potential_buyer,potential_buyer,0.8256,yes
+Apakah ada cabang di daerah Depok,potential_buyer,potential_buyer,0.5009,yes
+Minimum order buat delivery berapa,potential_buyer,potential_buyer,0.8672,yes
+Bisa bayar pake OVO gak,potential_buyer,complaint,0.5457,no
+Paket keluarga berapa orang,potential_buyer,potential_buyer,0.6247,yes
+Apakah ada menu promo hari ini,potential_buyer,potential_buyer,0.7076,yes
+Harga menu spesial berapa ya,potential_buyer,potential_buyer,0.9303,yes
+Harga paket makanan berapa ya,potential_buyer,potential_buyer,0.6327,yes
+Ada diskon atau promo tidak,potential_buyer,potential_buyer,0.4209,yes
+Rekomendasi menu apa aja nih,potential_buyer,potential_buyer,0.7874,yes
+Paket hematnya berapa orang,potential_buyer,potential_buyer,0.6253,yes
+Apakah ada yang lebih murah,potential_buyer,potential_buyer,0.5127,yes
+Kalian ada di daerah Jakarta tidak,potential_buyer,potential_buyer,0.3309,yes
+Minimum order kalian berapa,potential_buyer,potential_buyer,0.8332,yes
+Metode pembayaran apa saja,potential_buyer,inquiry,0.6795,no
+Harga di website sudah termasuk pajak atau tidak,potential_buyer,complaint,0.2816,no
+Paket bundle yang paling worth it apa,potential_buyer,potential_buyer,0.3177,yes
+Harga paket hematnya berapa?,potential_buyer,potential_buyer,0.8366,yes
+Apakah ada diskon untuk pembelian pertama?,potential_buyer,potential_buyer,0.8202,yes
+Menu apa yang paling enak disini?,potential_buyer,potential_buyer,0.8041,yes
+Paket combo yang paling worth it apa?,potential_buyer,potential_buyer,0.3210,yes
+Harganya beda jauh dengan restoran lain?,potential_buyer,churning,0.4042,no
+Apakah ada menu vegetarian disini?,potential_buyer,potential_buyer,0.8683,yes
+Kirim ke daerah Jakarta Selatan bisa?,potential_buyer,potential_buyer,0.4444,yes
+Minimal order untuk delivery berapa?,potential_buyer,potential_buyer,0.9449,yes
+Pembayaran apa saja yang diterima?,potential_buyer,inquiry,0.7594,no
+Apakah ada promo spesial hari ini?,potential_buyer,potential_buyer,0.7404,yes
+"Makanan enak banget, pelayanan juga oke",feedback_positive,feedback_positive,0.8838,yes
+"Saya suka makan di sini, harga terjangkau",feedback_positive,feedback_positive,0.4608,yes
+"Pengiriman cepat sekali, makasih ya",feedback_positive,feedback_positive,0.7942,yes
+"Aplikasi kalian mudah digunakan, top markotop",feedback_positive,feedback_positive,0.2797,yes
+Saya puas dengan pelayanan di tempat kalian,feedback_positive,feedback_positive,0.5761,yes
+"Makanan kalian enak, akan kembali lagi",feedback_positive,feedback_positive,0.6598,yes
+"Terima kasih atas bantuannya, sangat membantu",feedback_positive,feedback_positive,0.9234,yes
+"Kalian harus coba makan di sini, enak banget",feedback_positive,feedback_positive,0.5926,yes
+Saya sangat puas dengan pengalaman makan di sini,feedback_positive,feedback_positive,0.9606,yes
+Akan merekomendasikan tempat kalian ke teman-teman saya,feedback_positive,feedback_positive,0.6121,yes
+Makanan enak banget dan pengiriman cepat,feedback_positive,feedback_positive,0.7904,yes
+Saya puas dengan pelayanan kalian,feedback_positive,feedback_positive,0.6071,yes
+Harga murah dan rasa lezat,feedback_positive,feedback_positive,0.5827,yes
+Aplikasi kalian sangat mudah digunakan,feedback_positive,feedback_positive,0.7938,yes
+Makanannya enak dan worth it dengan harganya,feedback_positive,feedback_positive,0.8932,yes
+Saya sangat puas dengan pesanan saya,feedback_positive,feedback_positive,0.8399,yes
+Kalian harus cobain makanan disini,feedback_positive,feedback_positive,0.5213,yes
+Terima kasih atas bantuannya sangat membantu,feedback_positive,feedback_positive,0.9234,yes
+Saya pasti akan pesan lagi di sini,feedback_positive,feedback_positive,0.4789,yes
+Pelayanan dan makanan sangat memuaskan,feedback_positive,feedback_positive,0.9435,yes
+Makanan enak banget deh,feedback_positive,feedback_positive,0.8212,yes
+Pelayanan kamu cepat sekali,feedback_positive,feedback_positive,0.7172,yes
+Saya suka makan disini,feedback_positive,feedback_positive,0.3856,yes
+Harga murah dan rasanya enak,feedback_positive,feedback_positive,0.6296,yes
+Aplikasi kalian mudah digunakan,feedback_positive,potential_buyer,0.3072,no
+Saya akan pesan lagi nanti,feedback_positive,feedback_positive,0.4475,yes
+Makanan saya datang lebih cepat dari yang saya kira,feedback_positive,feedback_positive,0.4038,yes
+Karyawan restoran kalian sangat ramah,feedback_positive,feedback_positive,0.7513,yes
+Saya sangat puas dengan pelayanan kalian,feedback_positive,feedback_positive,0.9502,yes
+Terima kasih sudah membantu saya,feedback_positive,feedback_positive,0.4424,yes
+Makanan tadi malam enak banget,feedback_positive,feedback_positive,0.7917,yes
+Pelayanan kalian sangat memuaskan,feedback_positive,feedback_positive,0.8767,yes
+Saya suka sekali dengan rasa makanannya,feedback_positive,feedback_positive,0.6104,yes
+Harganya worth it dengan rasa yang didapat,feedback_positive,feedback_positive,0.6139,yes
+Bisa request lagi tidak untuk pesanan lain?,feedback_positive,churning,0.5927,no
+Saya sangat senang dengan pengalaman saya,feedback_positive,feedback_positive,0.8733,yes
+Saya pasti akan kembali lagi dan memesan,feedback_positive,feedback_positive,0.4205,yes
+Pengiriman yang cepat dan makanan masih hangat,feedback_positive,feedback_positive,0.8422,yes
+Terima kasih atas bantuan dan pelayanan yang baik,feedback_positive,feedback_positive,0.9123,yes
+"Makanannya enak banget, pelayanan juga cepat dan ramah, akan pesan lagi nanti",feedback_positive,feedback_positive,0.8762,yes
+Mau batalkan pesanan saya,churning,churning,0.8551,yes
+Saya kecewa dengan pelayanan kemarin,churning,churning,0.5898,yes
+Saya sudah pindah ke resto lain,churning,churning,0.3337,yes
+Mau hapus akun saya sekarang,churning,churning,0.3864,yes
+Saya tidak butuh layanan kalian lagi,churning,churning,0.6296,yes
+Harga kalian terlalu mahal,churning,churning,0.5150,yes
+Saya sudah makan di tempat lain,churning,churning,0.4041,yes
+Saya tidak puas dengan makanan kalian,churning,churning,0.6878,yes
+Tidak worth it untuk saya,churning,churning,0.4070,yes
+Saya tidak akan kembali lagi,churning,churning,0.8643,yes
+Saya pindah ke restoran lain,churning,churning,0.3378,yes
+Hapus akun saya sekarang juga,churning,complaint,0.3517,no
+Saya tidak butuh lagi jasa kalian,churning,churning,0.7970,yes
+Tidak mau kembali lagi ke sini,churning,churning,0.6664,yes
+Pelayanan kalian kurang memuaskan,churning,feedback_positive,0.5316,no
+Saya cari yang lebih murah,churning,inquiry,0.2893,no
+Mau batalkan pesanan dong,churning,churning,0.9304,yes
+Saya kecewa sama pelayanan kalian,churning,churning,0.4560,yes
+Saya udah pindah ke restoran lain,churning,churning,0.3294,yes
+Mau hapus akun saya dong,churning,churning,0.3746,yes
+Saya tidak butuh jasa kalian lagi,churning,churning,0.7764,yes
+Harganya terlalu mahal tidak worth it,churning,churning,0.6425,yes
+Tidak suka sama rasa makanan kalian,churning,feedback_positive,0.4081,no
+Pelayanan kalian memang kurang baik,churning,feedback_positive,0.5730,no
+Mau batalkan pesanan gak bisa ya,churning,churning,0.6255,yes
+Saya sudah pindah ke restoran lain,churning,churning,0.3068,yes
+Minta hapus akun saya dong,churning,churning,0.4192,yes
+Makan di kalian tidak worth it,churning,feedback_positive,0.3440,no
+Tidak mau kembali ke sini lagi,churning,churning,0.7074,yes
+Pelayanan kalian sangat mengecewakan,churning,feedback_positive,0.8549,no
+Tidak butuh lagi jasa kalian,churning,churning,0.5162,yes
+Mau refund dong pesanan saya,churning,churning,0.8133,yes
+Kalian terlalu lama prosesnya,churning,churning,0.4848,yes
+Saya tidak mau kembali lagi,churning,churning,0.8361,yes
+"Udah kecewa sama kalian, gak bakal pesan lagi",churning,churning,0.3770,yes
+"Gak butuh jasa kalian lagi, terlalu mahal",churning,churning,0.5266,yes
+"Saya sudah makan di tempat lain, pesanan batal",churning,churning,0.7003,yes
+"Saya kecewa sama pelayanan kemarin, gak mau makan di sini lagi",churning,churning,0.6200,yes
+"Saya sudah makan di tempat lain, pesanan saya batalin aja",churning,churning,0.7665,yes
+"Saya mau batalkan pesanan, tidak jadi makan di sini lagi",churning,churning,0.9073,yes
